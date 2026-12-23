@@ -92,7 +92,7 @@ one opens it full screen. It is the site's front page.
 | [Kestrel](kestrel/) | Small-batch clothing label, editorial | Product and bag pages, localStorage bag, lookbook, filterable range, archive timer |
 | [Kino](kino/) | Streaming service, near-black and amber | Poster-wall hero, live search, persistent My List, in-modal trailers |
 | [Sillage](sillage/) | Botanical fragrance house (multipage) | Herbarium of specimen plates, scent radar, blending bench, note explorer, scent-finder quiz, journal, wardrobe, engraved-bottle checkout, animated wordmark |
-| [The Terminal](the-terminal/) | Dark HUD gadget store (multipage) | Photo/schematic toggle, spec diff, build-a-rig console, manpage intel, price watches, command palette |
+| [The Terminal](the-terminal/) | Gadget store styled as an airport terminal (multipage) | Real product photos, split-flap arrivals board, departments as gates, photo and parts-diagram gallery, side by side compare, kit packer with weight, guides, price targets, quick search, boarding-pass receipt |
 | [DEADSTOCK](deadstock/) | Hype-drop streetwear store (multipage) | Real product photos, live countdown, box-opening reveals, lookbook, wishlist, raffle, full checkout |
 | [Umbral](umbral/) | Astro-tourism expedition company | Starfield parallax, live countdowns, expedition briefs, 3-mode sky simulator (eclipse/meteor/aurora) |
 | [Ember & Anvil](ember-and-anvil/) | Artisan blacksmith forge | Scroll-driven metal tempering, spark-burst hammer interaction |
