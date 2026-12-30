@@ -393,12 +393,6 @@ This project demonstrates:
 
 ---
 
-## 📝 License
-
-This project is open source and available for educational and personal use.
-
----
-
 ## 👨‍💻 Author
 
 **ArcadeHub Development Team**

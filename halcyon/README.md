@@ -3,7 +3,6 @@
 A weather app where the page *is* the weather. There are no weather icons and no dashboard cards - the entire viewport is a living sky scene painted from real conditions and the real local time of the place you search: the gradient shifts through dawn, day, dusk, and night; the sun and moon sit where they actually are in the sky; clouds drift by cloud-cover percentage; rain streaks, snow drifts, lightning flickers, and stars come out on clear nights.
 
 ![Status](https://img.shields.io/badge/Status-Active-brightgreen)
-![License](https://img.shields.io/badge/License-MIT-blue)
 ![API Key](https://img.shields.io/badge/API%20Key-Not%20Required-f2b880)
 
 ## The idea
@@ -52,7 +51,3 @@ start index.html      # or: npx serve
 ## Stack
 
 Vanilla HTML / CSS / JS. Young Serif + Sora. Every visual - sky, sun, moon, clouds, precipitation, stars, grain, charts - is generated in the browser; the only external assets are the two typefaces.
-
-## License
-
-MIT - see [LICENSE](../LICENSE).
